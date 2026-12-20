@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.HabitTracker" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/hijau_utama</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/hijau_muda</item>
+    </style>
+</resources>

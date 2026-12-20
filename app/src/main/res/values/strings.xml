@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Habit Tracker</string>
+    <string name="sapaan_pengguna">Halo, %1$s</string>
+    <string name="sapaan_tamu">Halo, Tamu</string>
+    <string name="cari_kebiasaan">Cari kebiasaan</string>
+    <string name="tombol_reset">Reset</string>
+    <string name="tambah_kebiasaan">Tambah kebiasaan</string>
+    <string name="judul_tambah_kebiasaan">Tambah Kebiasaan</string>
+    <string name="label_nama_kebiasaan">Nama kebiasaan (mis. Membaca Buku)</string>
+    <string name="label_catatan_kebiasaan">Catatan atau target harian (opsional)</string>
+    <string name="simpan_kebiasaan">Simpan Kebiasaan</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+    <string name="ubah_nama_pengguna">Ubah nama pengguna</string>
+    <string name="ringkasan_progres">Selesai hari ini: %1$d dari %2$d kebiasaan</string>
+    <string name="status_selesai">Selesai hari ini · Total: %1$d hari</string>
+    <string name="status_belum_selesai">Belum selesai · Total: %1$d hari</string>
+    <string name="pesan_selesai">\"%1$s\" ditandai selesai hari ini</string>
+    <string name="pesan_batal_selesai">\"%1$s\" dikembalikan ke belum selesai</string>
+    <string name="pesan_reset_selesai">Status harian semua kebiasaan telah direset</string>
+    <string name="pesan_dihapus">Kebiasaan \"%1$s\" telah dihapus</string>
+    <string name="judul_hapus_kebiasaan">Hapus kebiasaan?</string>
+    <string name="konfirmasi_hapus_kebiasaan">Yakin ingin menghapus \"%1$s\"?</string>
+    <string name="pesan_gagal_simpan">Gagal menyimpan kebiasaan</string>
+    <string name="teks_kosong">Belum ada kebiasaan yang cocok</string>
+</resources>
